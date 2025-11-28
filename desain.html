@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>William Jones | Developer Profile</title>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    
+    <header class="site-header">
+        <div class="container header-inner">
+            <h2>William <span>Jones</span></h2>
+            <nav class="nav">
+                <a href="#about-section">About</a>
+                <a href="#skills-section">Skills</a>
+                <a href="#portfolio-section">Portfolio</a>
+                <a href="#contact-section" class="btn-outline">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+   
+    <section class="hero">
+        <div class="container hero-grid">
+            
+            <div class="hero-left">
+                <p class="eyebrow">Hi, I am</p>
+                <h1 class="hero-name">William Jones</h1>
+                <p class="hero-sub">Front End Developer</p>
+
+                <div class="socials">
+                    <a href="#"><i data-feather="github"></i></a>
+                    <a href="#"><i data-feather="instagram"></i></a>
+                    <a href="#"><i data-feather="twitter"></i></a>
+                    <a href="#"><i data-feather="linkedin"></i></a>
+                </div>
+
+                <div class="hero-card">
+                    <h3>IT BERRIES</h3>
+                    <p>We craft modern interfaces & scalable front-end solutions. Focused on accessibility and performance.</p>
+                    <a class="btn" href="William_Jones_CV.pdf" download>Download CV</a>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="hero-panel"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <hr />
+
+   
+    <section id="about-section" class="about">
+        <div class="container section-inner">
+
+            <div class="section-header">
+                <h2>ABOUT ME</h2>
+                <p class="muted">Brief summary about the developer & approach.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-item">
+                    <h4>DESIGN</h4>
+                    <p>Focus on clean user-centered interfaces and visual systems.</p>
+                </div>
+
+                <div class="about-item">
+                    <h4>DEVELOPMENT</h4>
+                    <p>Writing maintainable HTML/CSS/JS with a component-driven mindset.</p>
+                </div>
+
+                <div class="about-item">
+                    <h4>MAINTENANCE</h4>
+                    <p>Optimizing and maintaining products for long-term quality.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <hr />
+
+  
+    <section id="skills-section" class="skills">
+        <div class="container section-inner">
+
+            <div class="section-header">
+                <h2>SKILLS</h2>
+            </div>
+
+            <div class="skills-block">
+
+                <h3>USING NOW:</h3>
+                <ul class="skill-list">
+                    <img src="html.png" alt="HTML" />
+                    <img src="css.png" alt="CSS" />
+                    <img src="java.png" alt="Java" />
+                    <img src="react.png" alt="React" />
+                    <img src="Bootstrap.png" alt="Bootstrap" />
+                    <img src="git.png" alt="Git" />
+                </ul>
+
+                <h3>LEARNING:</h3>
+                <ul class="skill-list small">
+                    <img src="java.png" alt="Java" />
+                    <img src="mysql.png" alt="MySQL" />
+                    <img src="mongodb.png" alt="MongoDB" />
+                    <img src="typescript.png" alt="Typescript" />
+
+            </div>
+
+        </div>
+    </section>
+
+    <hr />
+
+  
+    <section id="portfolio-section" class="portfolio">
+        <div class="container section-inner">
+
+            <div class="section-header">
+                <h2>MY <br>PORTFOLIO</h2>
+                <p class="muted">Selected works.</p>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="port-item"><img src="sertifikat.png" alt="Project 1" /></div>
+                <div class="port-item"><img src="sertifikat.png" alt="Project 2" /></div>
+                <div class="port-item"><img src="sertifikat.png" alt="Project 3" /></div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section id="contact-section" class="contact">
+        <div class="container section-inner contact-wrap">
+
+            <div class="section-header">
+                <h2>CONTACT</h2>
+                <p class="muted">Have a project? Let's talk.</p>
+            </div>
+
+            <form action="https://formspree.io/f/mgvdjdyw" method="POST" class="contact-form">
+                <input type="text" name="Name" placeholder="Your Name" required />
+                <input type="email" name="Email" placeholder="Your Email" required />
+                <textarea name="Pesan" rows="3" placeholder="Your Message" required></textarea>
+
+                <input type="hidden" name="_format" value="plain" />
+                <button type="submit" class="btn">Submit</button>
+            </form>
+
+        </div>
+    </section>
+
+    
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>© <span id="current-year"></span> William Jones — Full Stack Development</div>
+
+            <div class="footer-socials">
+                <a href="#"><i data-feather="github"></i></a>
+                <a href="#"><i data-feather="instagram"></i></a>
+                <a href="#"><i data-feather="twitter"></i></a>
+                <a href="#"><i data-feather="linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
